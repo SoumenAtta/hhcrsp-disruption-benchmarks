@@ -1,0 +1,912 @@
+[
+  {
+    "id": "T001",
+    "reference_id": "F021",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p8",
+          "p9"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T002",
+    "reference_id": "F021",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p7"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T003",
+    "reference_id": "F024",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p3",
+          "p10"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T004",
+    "reference_id": "F024",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p6"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T005",
+    "reference_id": "F027",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p8",
+          "p4"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T006",
+    "reference_id": "F027",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p5"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T007",
+    "reference_id": "F028",
+    "event": {
+      "kind": "absence",
+      "time": 75.0,
+      "caregiver_id": "c4"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T008",
+    "reference_id": "F029",
+    "event": {
+      "kind": "absence",
+      "time": 75.0,
+      "caregiver_id": "c4"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T009",
+    "reference_id": "F030",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p4",
+          "p0"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T010",
+    "reference_id": "F030",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p6"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T011",
+    "reference_id": "F033",
+    "event": {
+      "kind": "absence",
+      "time": 39.0,
+      "caregiver_id": "c2"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T012",
+    "reference_id": "F033",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p8",
+          "p7"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T013",
+    "reference_id": "F033",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p9"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T014",
+    "reference_id": "F036",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p8",
+          "p9"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T015",
+    "reference_id": "F036",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p3"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T016",
+    "reference_id": "F039",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p6",
+          "p2"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T017",
+    "reference_id": "F039",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p3"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T018",
+    "reference_id": "F040",
+    "event": {
+      "kind": "absence",
+      "time": 127.735,
+      "caregiver_id": "c2"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T019",
+    "reference_id": "F042",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "d0",
+          "p9"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T020",
+    "reference_id": "F042",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p6"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T021",
+    "reference_id": "F045",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p9",
+          "p3"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T022",
+    "reference_id": "F045",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p5"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T023",
+    "reference_id": "F048",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p4",
+          "p6"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T024",
+    "reference_id": "F048",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p5"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T025",
+    "reference_id": "F051",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p10",
+          "p3"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T026",
+    "reference_id": "F051",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T027",
+    "reference_id": "F054",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p3",
+          "p4"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T028",
+    "reference_id": "F054",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p6"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T029",
+    "reference_id": "F057",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "d0",
+          "p7"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T030",
+    "reference_id": "F057",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T031",
+    "reference_id": "F060",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p0",
+          "p3"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T032",
+    "reference_id": "F060",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T033",
+    "reference_id": "F063",
+    "event": {
+      "kind": "absence",
+      "time": 203.0,
+      "caregiver_id": "c1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T034",
+    "reference_id": "F063",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p2",
+          "p9"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T035",
+    "reference_id": "F063",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p3"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T036",
+    "reference_id": "F064",
+    "event": {
+      "kind": "absence",
+      "time": 47.5,
+      "caregiver_id": "c1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T037",
+    "reference_id": "F065",
+    "event": {
+      "kind": "absence",
+      "time": 203.0,
+      "caregiver_id": "c1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T038",
+    "reference_id": "F066",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p7",
+          "p5"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T039",
+    "reference_id": "F066",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p10"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T040",
+    "reference_id": "F069",
+    "event": {
+      "kind": "absence",
+      "time": 189.5,
+      "caregiver_id": "c1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T041",
+    "reference_id": "F069",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p6",
+          "p10"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T042",
+    "reference_id": "F069",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p3"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T043",
+    "reference_id": "F070",
+    "event": {
+      "kind": "absence",
+      "time": 189.5,
+      "caregiver_id": "c1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T044",
+    "reference_id": "F071",
+    "event": {
+      "kind": "absence",
+      "time": 189.5,
+      "caregiver_id": "c1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T045",
+    "reference_id": "F072",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p5",
+          "p9"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T046",
+    "reference_id": "F072",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p1"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T047",
+    "reference_id": "F075",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p1",
+          "p9"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T048",
+    "reference_id": "F075",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p10"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T049",
+    "reference_id": "F078",
+    "event": {
+      "kind": "travel",
+      "time": 30.0,
+      "affected_arcs": [
+        [
+          "p5",
+          "p1"
+        ]
+      ],
+      "affected_services": [],
+      "arc_factor": 1.5,
+      "service_factor": 1.0
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  },
+  {
+    "id": "T050",
+    "reference_id": "F078",
+    "event": {
+      "kind": "request",
+      "time": 30.0,
+      "patient_id": "p7"
+    },
+    "communication_horizons": [
+      30.0,
+      60.0,
+      120.0,
+      212.6454615981381
+    ]
+  }
+]
